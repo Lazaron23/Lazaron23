@@ -15,10 +15,10 @@ I'm an Information Systems student at Grand Valley State University, seeking a *
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **Federal Tax Calculator** | Estimates U.S. federal income tax for people with no dependents who earned under $120,000 | Python |
-| **Dice Game: Craps** | Simulates Craps using random numbers and function-based design | Python |
-| **Zip Code Database** | Looks up geographic information for over 40,000 U.S. zip codes | Python, OOP, file handling |
-| **Coffee Shop Website** (team) | Responsive site with menu, gallery and contact form. I was front-end developer and project coordinator | HTML, CSS, JavaScript |
+| **[Federal Tax Calculator](projects/python/federal-tax-calculator)** | Estimates U.S. federal income tax for people with no dependents who earned under $120,000 | Python |
+| **[Dice Game: Craps](projects/python/craps-dice-game)** | Simulates Craps using random numbers and function-based design | Python |
+| **[Zip Code Database](projects/python/zip-code-database)** | Looks up geographic information for over 40,000 U.S. zip codes | Python, OOP, file handling |
+| **[Coffee Shop Website](projects/web/coffee-shop-website)** (team) | Responsive site with menu, gallery and contact form. I was front-end developer and project coordinator | HTML, CSS, JavaScript |
 
 ## Experience
 
