@@ -29,4 +29,4 @@ I'm an Information Systems student at Grand Valley State University, seeking a *
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/lazaron-ruvina-72722b354/) · [ruvinal@mail.gvsu.edu](mailto:ruvinal@mail.gvsu.edu)
+[LinkedIn](https://www.linkedin.com/in/lazaron-ruvina-72722b354/) · [lazaronruvina@outlook.com](mailto:lazaronruvina@outlook.com)
