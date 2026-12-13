@@ -19,6 +19,7 @@ I'm an Information Systems student at Grand Valley State University, seeking a *
 | **[Dice Game: Craps](projects/python/craps-dice-game)** | Simulates Craps using random numbers and function-based design | Python |
 | **[Zip Code Database](projects/python/zip-code-database)** | Looks up geographic information for over 40,000 U.S. zip codes | Python, OOP, file handling |
 | **[Coffee Shop Website](projects/web/coffee-shop-website)** (team) | Responsive site with menu, gallery and contact form. I was front-end developer and project coordinator | HTML, CSS, JavaScript |
+| **[LAN Proposal for Pelican Life Sciences](projects/networking/pls-lan-proposal)** (team) | Network design and cost proposal answering a company's RFP, with qualifications, executive narrative and diagrams | Network design, technical writing |
 
 ## Experience
 
