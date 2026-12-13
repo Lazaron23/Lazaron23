@@ -1,0 +1,6 @@
+{
+  "name": "Vaucluse Genève — Haute Horlogerie",
+  "description": "Independent Swiss watchmaking maison featuring interactive 3D mechanical calibre inspection, tourbillon timepieces, and private salon bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
